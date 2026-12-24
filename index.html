@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Rudo CDL Training LLC | CDL School in El Paso, TX</title>
+<meta name="description" content="Professional, affordable and personalized CDL training in El Paso, Texas. 100% one-on-one driving instruction in English and Spanish. Call (915) 433-8343.">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#111;background:#fff;line-height:1.5}
+img{max-width:100%;height:auto;display:block}
+a{color:#0B5CAD}a:hover{color:#083F78}
+.wrap{max-width:1200px;margin:0 auto;padding-left:24px;padding-right:24px}
+.h{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.04;margin:0;letter-spacing:.01em}
+.eye{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.logo{background:#fff url(assets/logo.jpg) center/cover no-repeat;border-radius:50%;flex-shrink:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:6px;border:0;font:700 16px Inter,system-ui,sans-serif;text-decoration:none;letter-spacing:.02em;cursor:pointer;text-align:center}
+.btn-y{background:#FFD200;color:#111}.btn-y:hover{background:#FFE14D;color:#111}
+.btn-b{background:#0B5CAD;color:#fff}.btn-b:hover{background:#083F78;color:#fff}
+.btn-k{background:#111;color:#fff}.btn-k:hover{background:#333;color:#fff}
+.btn-g{background:#0E7A3B;color:#fff}.btn-g:hover{background:#0A5E2D;color:#fff}
+.btn-o{border:2px solid #fff;color:#fff}.btn-o:hover{background:#fff;color:#111}
+.btn-ok{border:2px solid #111;color:#111;background:transparent}.btn-ok:hover{background:#111;color:#fff}
+.topbar{background:#FFD200;font-size:14px;font-weight:600}
+.topbar .wrap{padding-top:6px;padding-bottom:6px;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;justify-content:space-between}
+.lang{display:flex;border:2px solid #111;border-radius:6px;overflow:hidden}
+.lang button{min-width:48px;min-height:36px;border:0;cursor:pointer;font:700 13px Inter,sans-serif;background:#FFD200;color:#111}
+.lang button[aria-pressed=true]{background:#111;color:#fff}
+header{background:#111}
+header .wrap{padding-top:14px;padding-bottom:14px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px}
+.nav a{color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:12px 2px}
+.nav a:hover{color:#FFD200}
+.nav a.btn-y,.nav a.btn-y:hover{color:#111;padding:0 20px;min-height:44px}
+section .wrap{padding-top:80px;padding-bottom:80px}
+.split{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.split>*{min-width:0}
+.hero{background:#0B5CAD;color:#fff}
+.hero h1{font-size:clamp(40px,6vw,76px)}
+.hero-photo{position:relative;flex:1 1 380px}
+.hero-photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;background:#FFD200;border-radius:10px}
+.hero-photo img{position:relative;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:35% 50%;border-radius:10px}
+h2.h{font-size:clamp(32px,4.5vw,52px)}
+.why{flex:1 1 480px;background:#F3F6FA;border-radius:10px;padding:32px}
+.why ul{margin:20px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px 24px}
+.why li{display:flex;gap:10px;font-weight:500}
+.why li::before{content:"";flex:0 0 22px;height:22px;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B5CAD' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E")}
+.dark{background:#111;color:#fff}
+.grid{display:grid;gap:20px}
+.programs{grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:36px}
+.program{background:#1D1D1D;border-top:5px solid #FFD200;border-radius:8px;padding:22px 20px}
+.program .h{font-size:34px;color:#FFD200}
+.program h3{margin:10px 0 0;font-size:18px;line-height:1.35}
+.packs{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:20px}
+.pack{border-radius:10px;padding:28px 26px;display:flex;flex-direction:column;gap:12px}
+.pack .h{font-size:46px}
+.pack p{margin:0}
+.pack .btn:first-of-type{margin-top:auto}
+.yellow{background:#FFD200}
+.gallery{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:36px}
+.gallery img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px}
+.reviews{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:24px}
+.reviews figure{margin:0;background:#fff;border-radius:10px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.reviews blockquote{margin:0;font-size:17px;line-height:1.55}
+.reviews figcaption{font-weight:700;font-size:15px;margin-top:auto}
+.stars{color:#0B5CAD;font-size:20px;letter-spacing:3px}
+.blue{background:#0B5CAD;color:#fff}
+form{flex:1 1 420px;background:#fff;color:#111;border-radius:10px;padding:32px;display:flex;flex-direction:column;gap:18px}
+form label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:14px}
+.fld{width:100%;min-height:52px;border:2px solid #111;border-radius:6px;padding:0 14px;font:500 16px Inter,system-ui,sans-serif;background:#fff;color:#111}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.row .btn{flex:1 1 180px}
+.map{flex:1 1 380px;min-height:340px;border:0;border-radius:10px;width:100%}
+footer{background:#111;color:#E6E6E6;font-size:14px}
+footer .wrap{padding-top:32px;padding-bottom:32px;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+@media (max-width:600px){section .wrap{padding-top:56px;padding-bottom:56px}.hero-photo::before{inset:12px -10px -12px 12px}form,.why{padding:22px}.brand .h{font-size:22px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <span data-i18n="slogan">Your future starts here.</span>
+  <div style="display:flex;align-items:center;gap:16px">
+    <a href="tel:+19154338343" style="color:#111;font-weight:700;padding:10px 0">(915) 433-8343</a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="btn-en" aria-pressed="true">EN</button>
+      <button type="button" id="btn-es" aria-pressed="false">ES</button>
+    </div>
+  </div>
+</div></div>
+
+<header><div class="wrap">
+  <a class="brand" href="#top">
+    <div class="logo" role="img" aria-label="El Rudo CDL Training logo" style="width:68px;height:68px"></div>
+    <span class="h" style="color:#fff;font-size:26px">El Rudo <span style="color:#FFD200">CDL Training</span></span>
+  </a>
+  <nav class="nav">
+    <a href="#about" data-i18n="navAbout">About</a>
+    <a href="#programs" data-i18n="navPrograms">Programs</a>
+    <a href="#success" data-i18n="navSuccess">Student success</a>
+    <a href="#contact" data-i18n="navContact">Contact us</a>
+    <a class="btn btn-y" href="#enroll" data-i18n="enroll">Enroll now</a>
+  </nav>
+</div></header>
+
+<main>
+<section id="top" class="hero"><div class="wrap split">
+  <div style="flex:1 1 480px;display:flex;flex-direction:column;gap:20px;align-items:flex-start">
+    <h1 class="h"><span data-i18n="heroA">Your future starts</span> <span style="color:#FFD200" data-i18n="heroB">behind the wheel.</span></h1>
+    <p style="margin:0;font-size:20px;max-width:540px" data-i18n="heroSub">Professional, affordable and personalized CDL training in El Paso, Texas.</p>
+    <p style="margin:0;font-weight:700;color:#FFD200" data-i18n="heroTag">100% one-on-one driving instruction. Real training. Real results.</p>
+    <div class="row" style="margin-top:8px">
+      <a class="btn btn-y" href="#enroll" style="min-height:58px;padding:0 34px;font-size:18px;flex:0 1 auto" data-i18n="enroll">Enroll now</a>
+      <a class="btn btn-o" href="tel:+19154338343" style="flex:0 1 auto"><span data-i18n="call">Call</span>&nbsp;(915) 433-8343</a>
+    </div>
+  </div>
+  <div class="hero-photo"><img src="assets/truck.jpg" alt="El Rudo CDL Training truck with an instructor and a student on the practice pad" width="1112" height="739"></div>
+</div></section>
+
+<section id="about"><div class="wrap split" style="align-items:center">
+  <div style="flex:1 1 380px;display:flex;flex-direction:column;gap:16px">
+    <span class="eye" style="color:#0B5CAD" data-i18n="aboutEye">About us</span>
+    <h2 class="h" data-i18n="aboutH">Locally owned. Built for El Paso drivers.</h2>
+    <p style="margin:0;font-size:18px;line-height:1.65;color:#333" data-i18n="aboutP">El Rudo CDL Training is a locally owned commercial driver training school in El Paso, Texas. We specialize in personalized, hands-on training designed to prepare students for a successful career in the trucking industry.</p>
+    <div style="display:flex;align-items:center;gap:16px;margin-top:12px">
+      <div class="logo" aria-hidden="true" style="width:96px;height:96px;border:3px solid #FFD200"></div>
+      <span class="h" style="font-size:24px;color:#0B5CAD" data-i18n="slogan">Your future starts here.</span>
+    </div>
+  </div>
+  <div class="why">
+    <h2 class="h" style="font-size:32px" data-i18n="whyH">Why choose us?</h2>
+    <ul id="why"></ul>
+  </div>
+</div></section>
+
+<section id="programs" class="dark"><div class="wrap">
+  <span class="eye" style="color:#FFD200" data-i18n="progEye">Training programs</span>
+  <h2 class="h" style="margin-top:12px" data-i18n="progH">Choose your CDL training program</h2>
+  <div class="grid programs" id="program-list"></div>
+  <h3 class="h" style="font-size:32px;margin-top:64px" data-i18n="packH">Class A CDL packages</h3>
+  <div class="grid packs" id="pack-list"></div>
+  <div class="row" style="align-items:center;gap:16px 24px;margin-top:28px">
+    <p style="margin:0;font-size:18px" data-i18n="packNote">Contact us for pricing and enrollment information.</p>
+    <a class="btn btn-y" href="#enroll" style="flex:0 1 auto" data-i18n="enroll">Enroll now</a>
+  </div>
+</div></section>
+
+<section id="success" class="yellow"><div class="wrap">
+  <span class="eye" data-i18n="sucEye">Student success</span>
+  <h2 class="h" style="margin-top:12px" data-i18n="sucH">Welcome to the El Rudo family</h2>
+  <div class="grid gallery">
+    <img src="assets/grad1.jpg" alt="Graduate holding his license paperwork in front of the school bus" width="688" height="918">
+    <img src="assets/grad2.jpg" alt="Graduate holding his license paperwork beside the El Rudo training truck" width="688" height="918">
+    <img src="assets/grad3.jpg" alt="Graduate in a safety jacket holding his license paperwork beside the El Rudo training truck" width="688" height="918">
+  </div>
+  <div class="grid reviews">
+    <figure><div class="stars" role="img" aria-label="5 stars">★★★★★</div><blockquote>&ldquo;The training was exceptional, I could not have picked a better school.&rdquo;</blockquote><figcaption>Hussain B. · Google</figcaption></figure>
+    <figure><div class="stars" role="img" aria-label="5 stars">★★★★★</div><blockquote>&ldquo;They do not make fake promises. They will be with you all the way!&rdquo;</blockquote><figcaption>Nathan D. · Google</figcaption></figure>
+    <figure><div class="stars" role="img" aria-label="5 stars">★★★★★</div><blockquote>&ldquo;Passed my CDL skills test on the first try.&rdquo;</blockquote><figcaption>Eduardo S. · Google</figcaption></figure>
+  </div>
+  <div class="row" style="align-items:center;gap:12px 24px;margin-top:28px">
+    <span class="h" style="font-size:30px">5.0 ★ · 238 <span data-i18n="gRev">Google reviews</span></span>
+    <a class="btn btn-k" style="flex:0 1 auto" href="https://www.google.com/maps/search/?api=1&query=El+Rudo+CDL+Training+LLC+El+Paso+TX" target="_blank" rel="noopener" data-i18n="gAll">Read all reviews</a>
+  </div>
+</div></section>
+
+<section id="enroll" class="blue"><div class="wrap split">
+  <div style="flex:1 1 400px;display:flex;flex-direction:column;gap:16px">
+    <span class="eye" style="color:#FFD200" data-i18n="enroll">Enroll now</span>
+    <h2 class="h" style="font-size:clamp(34px,5vw,60px)" data-i18n="enH">Ready to start? Tell us about you.</h2>
+    <p style="margin:0;font-size:18px;max-width:500px" data-i18n="enP">Fill in your details and send them to us by WhatsApp or text. We reply with pricing, payment plans and the next start date.</p>
+  </div>
+  <form id="enroll-form" onsubmit="return false">
+    <label><span data-i18n="fName">Full name</span><input class="fld" id="f-name" type="text" autocomplete="name"></label>
+    <label><span data-i18n="fPhone">Phone number</span><input class="fld" id="f-phone" type="tel" autocomplete="tel"></label>
+    <label><span data-i18n="fEmail">Email address</span><input class="fld" id="f-email" type="email" autocomplete="email"></label>
+    <label><span data-i18n="fProg">Program or package of interest</span><select class="fld" id="f-prog"></select></label>
+    <label><span data-i18n="fPermit">Do you currently have your CDL learner’s permit?</span><select class="fld" id="f-permit"></select></label>
+    <label><span data-i18n="fLang">Preferred language</span><select class="fld" id="f-lang"><option>English</option><option>Español</option></select></label>
+    <label><span data-i18n="fStart">Preferred start date</span><input class="fld" id="f-start" type="date"></label>
+    <div class="row" style="margin-top:6px">
+      <a class="btn btn-g" id="send-wa" href="https://wa.me/19154338343" target="_blank" rel="noopener" data-i18n="sendWa">Send by WhatsApp</a>
+      <a class="btn btn-k" id="send-sms" href="sms:+19154338343" data-i18n="sendSms">Send by text</a>
+    </div>
+    <p style="margin:0;font-size:14px;color:#444" data-i18n="fNote">Your message goes straight to our phone at (915) 433-8343.</p>
+  </form>
+</div></section>
+
+<section id="contact"><div class="wrap split" style="align-items:stretch">
+  <div style="flex:1 1 420px;display:flex;flex-direction:column;gap:18px;align-items:flex-start">
+    <span class="eye" style="color:#0B5CAD" data-i18n="navContact">Contact us</span>
+    <h2 class="h" data-i18n="conH">Come see us on Montana Ave</h2>
+    <p style="margin:0;font-size:19px">13221 Montana Ave, El Paso, TX 79938<br><a href="tel:+19154338343" style="font-weight:700">(915) 433-8343</a></p>
+    <div class="row">
+      <a class="btn btn-b" style="flex:0 1 auto" href="tel:+19154338343" data-i18n="call">Call</a>
+      <a class="btn btn-k" style="flex:0 1 auto" href="sms:+19154338343" data-i18n="text">Text us</a>
+      <a class="btn btn-g" style="flex:0 1 auto" href="https://wa.me/19154338343" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <div class="row" style="gap:8px 24px;font-weight:700">
+      <a href="https://www.facebook.com/Elrudotruckforent/" target="_blank" rel="noopener" style="padding:12px 0">Facebook</a>
+      <a id="ig-link" href="https://www.instagram.com/" target="_blank" rel="noopener" style="padding:12px 0">Instagram</a>
+    </div>
+  </div>
+  <iframe class="map" title="Map showing El Rudo CDL Training at 13221 Montana Ave, El Paso, TX" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=El+Rudo+CDL+Training+LLC,+13221+Montana+Ave,+El+Paso,+TX+79938&output=embed"></iframe>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div style="display:flex;align-items:center;gap:12px">
+    <div class="logo" aria-hidden="true" style="width:48px;height:48px"></div>
+    <span>&copy; 2026 El Rudo CDL Training LLC · <span data-i18n="slogan">Your future starts here.</span></span>
+  </div>
+  <nav class="nav">
+    <a href="https://www.facebook.com/Elrudotruckforent/" target="_blank" rel="noopener">Facebook</a>
+    <a href="#enroll" data-i18n="enroll">Enroll now</a>
+  </nav>
+</div></footer>
+
+<script>
+/* ---- Settings: paste the six Square checkout links here ---- */
+var SQUARE = {
+  basicFull: "#enroll", basicDown: "#enroll",
+  plusFull: "#enroll", plusDown: "#enroll",
+  premiumFull: "#enroll", premiumDown: "#enroll"
+};
+var PHONE = "19154338343";
+
+var L = {
+en: { slogan:"Your future starts here.", navAbout:"About", navPrograms:"Programs", navSuccess:"Student success", navContact:"Contact us", enroll:"Enroll now", call:"Call", text:"Text us",
+heroA:"Your future starts", heroB:"behind the wheel.", heroSub:"Professional, affordable and personalized CDL training in El Paso, Texas.", heroTag:"100% one-on-one driving instruction. Real training. Real results.",
+aboutEye:"About us", aboutH:"Locally owned. Built for El Paso drivers.", aboutP:"El Rudo CDL Training is a locally owned commercial driver training school in El Paso, Texas. We specialize in personalized, hands-on training designed to prepare students for a successful career in the trucking industry.",
+whyH:"Why choose us?", progEye:"Training programs", progH:"Choose your CDL training program", packH:"Class A CDL packages", packNote:"Contact us for pricing and enrollment information.",
+sucEye:"Student success", sucH:"Welcome to the El Rudo family", gRev:"Google reviews", gAll:"Read all reviews",
+payFull:"Pay in full", payDown:"Make a $500 down payment",
+enH:"Ready to start? Tell us about you.", enP:"Fill in your details and send them to us by WhatsApp or text. We reply with pricing, payment plans and the next start date.",
+fName:"Full name", fPhone:"Phone number", fEmail:"Email address", fProg:"Program or package of interest", fPermit:"Do you currently have your CDL learner\u2019s permit?", fLang:"Preferred language", fStart:"Preferred start date",
+sendWa:"Send by WhatsApp", sendSms:"Send by text", fNote:"Your message goes straight to our phone at (915) 433-8343.", conH:"Come see us on Montana Ave",
+hi:"Hi, I want to enroll at El Rudo CDL Training.", lName:"Name", lPhone:"Phone", lEmail:"Email", lProg:"Program", lPermit:"Has permit", lLang:"Language", lStart:"Start date", yes:"Yes", no:"No", sel:"Select",
+why:["100% one-on-one behind-the-wheel training","No shared driving hours","Flexible schedules","English and Spanish instruction","Automatic and manual transmission trucks","Online theory training","CDL examination preparation","Affordable payment plans"],
+programs:["Class A CDL Training","Class B CDL with Passenger and School Bus Endorsements","Manual Transmission Restriction Removal","Hazmat Endorsement","CDL Refresher Training"],
+classA:"Class A CDL", hours:"hours", btw:"of behind-the-wheel training", basic:"Basic", unlimited:"Unlimited", unlimitedBody:"Unlimited practice, subject to program terms" },
+es: { slogan:"Tu futuro empieza aquí.", navAbout:"Nosotros", navPrograms:"Programas", navSuccess:"Graduados", navContact:"Contacto", enroll:"Inscríbete", call:"Llamar", text:"Mensaje de texto",
+heroA:"Tu futuro empieza", heroB:"detrás del volante.", heroSub:"Entrenamiento CDL profesional, accesible y personalizado en El Paso, Texas.", heroTag:"Instrucción de manejo 100% uno a uno. Entrenamiento real. Resultados reales.",
+aboutEye:"Nosotros", aboutH:"Negocio local. Hecho para choferes de El Paso.", aboutP:"El Rudo CDL Training es una escuela local de manejo comercial en El Paso, Texas. Nos especializamos en entrenamiento práctico y personalizado, diseñado para preparar a nuestros estudiantes para una carrera exitosa en la industria del transporte.",
+whyH:"¿Por qué elegirnos?", progEye:"Programas de entrenamiento", progH:"Elige tu programa de entrenamiento CDL", packH:"Paquetes CDL Clase A", packNote:"Contáctanos para precios e información de inscripción.",
+sucEye:"Nuestros graduados", sucH:"Bienvenidos a la familia El Rudo", gRev:"reseñas en Google", gAll:"Ver todas las reseñas",
+payFull:"Pagar completo", payDown:"Dar $500 de enganche",
+enH:"¿Listo para empezar? Cuéntanos de ti.", enP:"Llena tus datos y envíalos por WhatsApp o mensaje de texto. Te respondemos con precios, planes de pago y la próxima fecha de inicio.",
+fName:"Nombre completo", fPhone:"Número de teléfono", fEmail:"Correo electrónico", fProg:"Programa o paquete de interés", fPermit:"¿Ya tienes tu permiso de aprendizaje CDL?", fLang:"Idioma preferido", fStart:"Fecha de inicio preferida",
+sendWa:"Enviar por WhatsApp", sendSms:"Enviar por texto", fNote:"Tu mensaje llega directo a nuestro teléfono: (915) 433-8343.", conH:"Visítanos en Montana Ave",
+hi:"Hola, quiero inscribirme en El Rudo CDL Training.", lName:"Nombre", lPhone:"Teléfono", lEmail:"Correo", lProg:"Programa", lPermit:"Tiene permiso", lLang:"Idioma", lStart:"Fecha de inicio", yes:"Sí", no:"No", sel:"Selecciona",
+why:["Entrenamiento 100% uno a uno detrás del volante","Sin horas de manejo compartidas","Horarios flexibles","Instrucción en inglés y español","Camiones automáticos y estándar","Teoría en línea","Preparación para el examen CDL","Planes de pago accesibles"],
+programs:["Entrenamiento CDL Clase A","CDL Clase B con endosos de pasajeros y autobús escolar","Eliminación de restricción de transmisión manual","Endoso Hazmat","Curso de repaso CDL"],
+classA:"CDL Clase A", hours:"horas", btw:"de entrenamiento detrás del volante", basic:"Básico", unlimited:"Ilimitado", unlimitedBody:"Práctica ilimitada, sujeta a los términos del programa" }
+};
+
+var lang = "en";
+function $(id){ return document.getElementById(id); }
+function el(tag, cls, text){ var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+function render(){
+  var t = L[lang];
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-i18n]").forEach(function(n){ n.textContent = t[n.getAttribute("data-i18n")]; });
+  $("btn-en").setAttribute("aria-pressed", lang === "en");
+  $("btn-es").setAttribute("aria-pressed", lang === "es");
+
+  var why = $("why"); why.textContent = "";
+  t.why.forEach(function(w){ var li = el("li"); li.appendChild(el("span", "", w)); why.appendChild(li); });
+
+  var pl = $("program-list"); pl.textContent = "";
+  t.programs.forEach(function(p, i){ var d = el("div", "program"); d.appendChild(el("div", "h", "0" + (i + 1))); d.appendChild(el("h3", "", p)); pl.appendChild(d); });
+
+  var packs = [
+    { name: t.basic, big: "20 " + t.hours, body: t.btw, bg: "#FFFFFF", fg: "#111111", b1: "btn btn-b", b2: "btn btn-ok", full: SQUARE.basicFull, down: SQUARE.basicDown },
+    { name: "Plus", big: "27 " + t.hours, body: t.btw, bg: "#0B5CAD", fg: "#FFFFFF", b1: "btn btn-y", b2: "btn btn-o", full: SQUARE.plusFull, down: SQUARE.plusDown },
+    { name: "Premium", big: t.unlimited, body: t.unlimitedBody, bg: "#FFD200", fg: "#111111", b1: "btn btn-k", b2: "btn btn-ok", full: SQUARE.premiumFull, down: SQUARE.premiumDown }
+  ];
+  var pk = $("pack-list"); pk.textContent = "";
+  packs.forEach(function(k){
+    var d = el("div", "pack"); d.style.background = k.bg; d.style.color = k.fg;
+    d.appendChild(el("span", "eye", k.name)); d.appendChild(el("div", "h", k.big)); d.appendChild(el("p", "", k.body));
+    var a = el("a", k.b1, t.payFull); a.href = k.full; d.appendChild(a);
+    var b = el("a", k.b2, t.payDown); b.href = k.down; d.appendChild(b);
+    [a, b].forEach(function(x){ if (x.getAttribute("href").charAt(0) !== "#") { x.target = "_blank"; x.rel = "noopener"; } });
+    pk.appendChild(d);
+  });
+
+  var prog = $("f-prog"); prog.textContent = "";
+  packs.map(function(k){ return t.classA + " \u2013 " + k.name + " (" + k.big + ")"; }).concat(t.programs.slice(1)).forEach(function(o){ prog.appendChild(el("option", "", o)); });
+  var permit = $("f-permit"); permit.textContent = "";
+  var first = el("option", "", t.sel); first.value = ""; permit.appendChild(first);
+  permit.appendChild(el("option", "", t.yes)); permit.appendChild(el("option", "", t.no));
+  $("f-lang").value = lang === "es" ? "Español" : "English";
+  updateLinks();
+}
+
+function updateLinks(){
+  var t = L[lang];
+  var msg = encodeURIComponent([t.hi,
+    t.lName + ": " + $("f-name").value, t.lPhone + ": " + $("f-phone").value, t.lEmail + ": " + $("f-email").value,
+    t.lProg + ": " + $("f-prog").value, t.lPermit + ": " + $("f-permit").value, t.lLang + ": " + $("f-lang").value,
+    t.lStart + ": " + $("f-start").value].join("\n"));
+  $("send-wa").href = "https://wa.me/" + PHONE + "?text=" + msg;
+  $("send-sms").href = "sms:+" + PHONE + "?&body=" + msg;
+}
+
+$("btn-en").addEventListener("click", function(){ lang = "en"; render(); });
+$("btn-es").addEventListener("click", function(){ lang = "es"; render(); });
+$("enroll-form").addEventListener("input", updateLinks);
+$("enroll-form").addEventListener("change", updateLinks);
+render();
+</script>
+</body>
+</html>
