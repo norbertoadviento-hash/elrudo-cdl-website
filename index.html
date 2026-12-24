@@ -60,6 +60,7 @@ h2.h{font-size:clamp(32px,4.5vw,52px)}
 .pack{border-radius:10px;padding:28px 26px;display:flex;flex-direction:column;gap:12px}
 .pack .h{font-size:46px}
 .pack p{margin:0}
+.pack .price{font-size:34px;margin-top:4px}
 .pack .btn:first-of-type{margin-top:auto}
 .yellow{background:#FFD200}
 .gallery{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:36px}
@@ -146,7 +147,7 @@ footer .wrap{padding-top:32px;padding-bottom:32px;display:flex;flex-wrap:wrap;ga
   <h3 class="h" style="font-size:32px;margin-top:64px" data-i18n="packH">Class A CDL packages</h3>
   <div class="grid packs" id="pack-list"></div>
   <div class="row" style="align-items:center;gap:16px 24px;margin-top:28px">
-    <p style="margin:0;font-size:18px" data-i18n="packNote">Contact us for pricing and enrollment information.</p>
+    <p style="margin:0;font-size:18px" data-i18n="packNote">Contact us for payment plans and enrollment information.</p>
     <a class="btn btn-y" href="#enroll" style="flex:0 1 auto" data-i18n="enroll">Enroll now</a>
   </div>
 </div></section>
@@ -235,7 +236,7 @@ var L = {
 en: { slogan:"Your future starts here.", navAbout:"About", navPrograms:"Programs", navSuccess:"Student success", navContact:"Contact us", enroll:"Enroll now", call:"Call", text:"Text us",
 heroA:"Your future starts", heroB:"behind the wheel.", heroSub:"Professional, affordable and personalized CDL training in El Paso, Texas.", heroTag:"100% one-on-one driving instruction. Real training. Real results.",
 aboutEye:"About us", aboutH:"Locally owned. Built for El Paso drivers.", aboutP:"El Rudo CDL Training is a locally owned commercial driver training school in El Paso, Texas. We specialize in personalized, hands-on training designed to prepare students for a successful career in the trucking industry.",
-whyH:"Why choose us?", progEye:"Training programs", progH:"Choose your CDL training program", packH:"Class A CDL packages", packNote:"Contact us for pricing and enrollment information.",
+whyH:"Why choose us?", progEye:"Training programs", progH:"Choose your CDL training program", packH:"Class A CDL packages", packNote:"Contact us for payment plans and enrollment information.",
 sucEye:"Student success", sucH:"Welcome to the El Rudo family", gRev:"Google reviews", gAll:"Read all reviews",
 payFull:"Pay in full", payDown:"Make a $500 down payment",
 enH:"Ready to start? Tell us about you.", enP:"Fill in your details and send them to us by WhatsApp or text. We reply with pricing, payment plans and the next start date.",
@@ -248,7 +249,7 @@ classA:"Class A CDL", hours:"hours", btw:"of behind-the-wheel training", basic:"
 es: { slogan:"Tu futuro empieza aquí.", navAbout:"Nosotros", navPrograms:"Programas", navSuccess:"Graduados", navContact:"Contacto", enroll:"Inscríbete", call:"Llamar", text:"Mensaje de texto",
 heroA:"Tu futuro empieza", heroB:"detrás del volante.", heroSub:"Entrenamiento CDL profesional, accesible y personalizado en El Paso, Texas.", heroTag:"Instrucción de manejo 100% uno a uno. Entrenamiento real. Resultados reales.",
 aboutEye:"Nosotros", aboutH:"Negocio local. Hecho para choferes de El Paso.", aboutP:"El Rudo CDL Training es una escuela local de manejo comercial en El Paso, Texas. Nos especializamos en entrenamiento práctico y personalizado, diseñado para preparar a nuestros estudiantes para una carrera exitosa en la industria del transporte.",
-whyH:"¿Por qué elegirnos?", progEye:"Programas de entrenamiento", progH:"Elige tu programa de entrenamiento CDL", packH:"Paquetes CDL Clase A", packNote:"Contáctanos para precios e información de inscripción.",
+whyH:"¿Por qué elegirnos?", progEye:"Programas de entrenamiento", progH:"Elige tu programa de entrenamiento CDL", packH:"Paquetes CDL Clase A", packNote:"Contáctanos para planes de pago e información de inscripción.",
 sucEye:"Nuestros graduados", sucH:"Bienvenidos a la familia El Rudo", gRev:"reseñas en Google", gAll:"Ver todas las reseñas",
 payFull:"Pagar completo", payDown:"Dar $500 de enganche",
 enH:"¿Listo para empezar? Cuéntanos de ti.", enP:"Llena tus datos y envíalos por WhatsApp o mensaje de texto. Te respondemos con precios, planes de pago y la próxima fecha de inicio.",
@@ -278,14 +279,14 @@ function render(){
   t.programs.forEach(function(p, i){ var d = el("div", "program"); d.appendChild(el("div", "h", "0" + (i + 1))); d.appendChild(el("h3", "", p)); pl.appendChild(d); });
 
   var packs = [
-    { name: t.basic, big: "20 " + t.hours, body: t.btw, bg: "#FFFFFF", fg: "#111111", b1: "btn btn-b", b2: "btn btn-ok", full: SQUARE.basicFull, down: SQUARE.basicDown },
-    { name: "Plus", big: "27 " + t.hours, body: t.btw, bg: "#0B5CAD", fg: "#FFFFFF", b1: "btn btn-y", b2: "btn btn-o", full: SQUARE.plusFull, down: SQUARE.plusDown },
-    { name: "Premium", big: t.unlimited, body: t.unlimitedBody, bg: "#FFD200", fg: "#111111", b1: "btn btn-k", b2: "btn btn-ok", full: SQUARE.premiumFull, down: SQUARE.premiumDown }
+    { name: t.basic, big: "20 " + t.hours, price: "$2,300", body: t.btw, bg: "#FFFFFF", fg: "#111111", b1: "btn btn-b", b2: "btn btn-ok", full: SQUARE.basicFull, down: SQUARE.basicDown },
+    { name: "Plus", big: "27 " + t.hours, price: "$2,650", body: t.btw, bg: "#0B5CAD", fg: "#FFFFFF", b1: "btn btn-y", b2: "btn btn-o", full: SQUARE.plusFull, down: SQUARE.plusDown },
+    { name: "Premium", big: t.unlimited, price: "$3,000", body: t.unlimitedBody, bg: "#FFD200", fg: "#111111", b1: "btn btn-k", b2: "btn btn-ok", full: SQUARE.premiumFull, down: SQUARE.premiumDown }
   ];
   var pk = $("pack-list"); pk.textContent = "";
   packs.forEach(function(k){
     var d = el("div", "pack"); d.style.background = k.bg; d.style.color = k.fg;
-    d.appendChild(el("span", "eye", k.name)); d.appendChild(el("div", "h", k.big)); d.appendChild(el("p", "", k.body));
+    d.appendChild(el("span", "eye", k.name)); d.appendChild(el("div", "h", k.big)); d.appendChild(el("p", "", k.body)); d.appendChild(el("div", "h price", k.price));
     var a = el("a", k.b1, t.payFull); a.href = k.full; d.appendChild(a);
     var b = el("a", k.b2, t.payDown); b.href = k.down; d.appendChild(b);
     [a, b].forEach(function(x){ if (x.getAttribute("href").charAt(0) !== "#") { x.target = "_blank"; x.rel = "noopener"; } });
